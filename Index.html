@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine 💘</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ffd6e8, #fff1f7);
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 26px;
+  text-align: center;
+  width: 90%;
+  max-width: 390px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+  animation: pop 0.5s ease;
+}
+
+@keyframes pop {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+h1 {
+  color: #ff4d6d;
+  font-size: 22px;
+  margin-bottom: 14px;
+}
+
+p {
+  font-size: 15.5px;
+  color: #555;
+  line-height: 1.6;
+}
+
+button {
+  border: none;
+  border-radius: 30px;
+  padding: 12px 26px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 18px;
+  background: #ff4d6d;
+  color: white;
+}
+
+.heart {
+  position: fixed;
+  bottom: -20px;
+  font-size: 20px;
+  animation: floatUp 4s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-120vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card" id="box">
+  <h1>💘</h1>
+  <p>Will you be my Valentine?</p>
+  <button onclick="slide1()">Yes 💖</button>
+</div>
+
+<script>
+const box = document.getElementById("box");
+
+function hearts() {
+  setInterval(() => {
+    const h = document.createElement("div");
+    h.className = "heart";
+    h.innerText = "💗";
+    h.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(h);
+    setTimeout(() => h.remove(), 4000);
+  }, 300);
+}
+
+function slide1() {
+  hearts();
+  box.innerHTML = `
+    <h1>My Mannu 💗😼</h1>
+    <p>
+    You are my answered prayer, my happiest miracle.
+    Loving you feels natural, like breathing — quiet, deep, and necessary.
+    With you, even the smallest moments become precious memories. 🧿🍀🫀✨
+    <br><br>
+    My favorite one will always be when we move our heads,
+    our hair flying everywhere, laughing and saying
+    “shew shew shew” 🤭
+    It’s silly, it’s simple, but in that moment,
+    I see us carefree, happy, and completely in love. 🥰
+    <br><br>
+    You make my world softer, brighter, and more meaningful.
+    In your smile, I find peace 🫀✨.
+    In your presence, I find home 🏠.
+    My heart will always choose you again and again. 👉🏻👈🏻
+    </p>
+    <button onclick="slide2()">Next 💘</button>
+  `;
+}
+
+function slide2() {
+  box.innerHTML = `
+    <h1>💖</h1>
+    <p>
+    I am very glad to have you as my Valentine 💘
+    <br><br>
+    My lovely <b>mannuu</b>,
+    I loveee youuu sooo muchhh yawrrr 🤧🫀✨
+    <br><br>
+    muawhhh 😘
+    </p>
+    <button onclick="slide3()">Next ✨</button>
+  `;
+}
+
+function slide3() {
+  box.innerHTML = `
+    <h1>🫀</h1>
+    <p>
+    You’re my safe place, my strength,
+    my reason to believe in love.
+    <br><br>
+    I promise to stand by you,
+    to care for you,
+    and to love you a little more every day —
+    in small moments,
+    in silence,
+    and in forever.
+    </p>
+    <button onclick="slide4()">Next 💞</button>
+  `;
+}
+
+function slide4() {
+  box.innerHTML = `
+    <h1>✨</h1>
+    <p>
+    I don’t know how to measure love,
+    but I know this —
+    every time I think of you,
+    my heart feels lighter,
+    calmer,
+    and happier.
+    <br><br>
+    You’re not just a part of my life,
+    you are my life.
+    In your smile, I find peace.
+    In your voice, I find home.
+    </p>
+    <button onclick="slide5()">Next 💗</button>
+  `;
+}
+
+function slide5() {
+  box.innerHTML = `
+    <h1>❤️</h1>
+    <p>
+    I love you more than words can explain —
+    more than distance,
+    more than time,
+    more than my fears.
+    <br><br>
+    Even on days I don’t say it enough,
+    my heart is always choosing you.
+    Every single time.
+    <br><br>
+    Thank you so much for saying yes 😋😋
+    </p>
+  `;
+}
+</script>
+
+</body>
+</html>
